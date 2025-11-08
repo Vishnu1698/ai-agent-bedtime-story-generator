@@ -1,0 +1,29 @@
+User Request
+    |
+    v
+Storyteller Draft
+    |
+    v
+Judge Scores and Tips
+    |
+    v
+Pass bar met?
+    | 
+    +-- yes --> Return Story and Report
+    |
+    +-- no
+         |
+         v
+     Refine Using Tips
+         |
+         v
+     Re-judge
+         |
+         v
+Optional User Feedback
+         |
+         v
+Optional Safety Scan (checks disallowed words)
+         |
+         v
+Return Final Story and Report
